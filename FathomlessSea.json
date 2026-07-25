@@ -10,7 +10,7 @@
     "banner_credit" : "",
     "types" : [ "player_cards", "investigators" ],
     "status" : "beta",
-    "date_updated" : "2026-06-09T12:25:34.0574277",
+    "date_updated" : "2026-07-25T11:06:06.7116268",
     "generator" : "Zoop 3.6, AHLCG plugin 9.94, Strange Eons 3.5.1"
   },
   "data" : {
@@ -54,19 +54,19 @@
       "enemy_fight" : 3,
       "enemy_horror" : 1,
       "faction_code" : "neutral",
-      "health" : 4,
+      "health" : 5,
       "health_per_investigator" : false,
-      "name" : "Fish",
+      "name" : "Ashfin Shark",
       "pack_code" : "659e5f7c-789d-4db6-bd4a-ebe4b16b9cd1",
       "position" : 1,
       "quantity" : 1,
       "restrictions" : "investigator:1e2a64c1-fc3a-48ae-93b7-2e18d239e9cf",
       "subtype_code" : "weakness",
-      "text" : "<b>Spawn</b> - Location farthest from you.\n<b>Prey</b> - Abel Crowe only.\nHunter.\n<b>Forced</b> - After Fish enters a location: Discard each card attached to its location that Makya owns. Then, deal 1 damage to Fish for each card discarded by this effect.",
+      "text" : "<b>Spawn</b> - Location farthest from you.\n<b>Prey</b> - Abel Crowe only.\nHunter.\n<b>Forced</b> - After Ashfin Shark enters a location: Discard each player card attached to its location. Then, deal 1 damage to it for each card discarded by this effect.",
       "traits" : "Monster.",
       "type_code" : "enemy",
-      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1779973892/nbzq10meob06r1wsdaoc.jpg",
-      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1780112814/ev97rdctzviobleldsbj.png"
+      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1784991941/syncjbtlwg0xbbk1k23s.jpg",
+      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1784991942/flc5zhgqqnx9jpwrdtjp.png"
     }, {
       "code" : "02f082ab-ea5f-4639-aaa4-94837dbae60f",
       "cost" : 3,
@@ -192,8 +192,8 @@
       "traits" : "Tactic.",
       "type_code" : "event",
       "xp" : 4,
-      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932680/qqa7iirvovnsrdmeogva.jpg",
-      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932682/honxmknc70utlglkay1j.png"
+      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781793253/eylnxalyh8kay1a7t57n.jpg",
+      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781795731/irwuzyl3tazpxvigj45m.png"
     }, {
       "code" : "0af3567a-5a27-4c18-90e6-fdae6c59c564",
       "cost" : 2,
@@ -284,21 +284,21 @@
       "cost" : 3,
       "deck_limit" : 1,
       "faction_code" : "guardian",
-      "illustrator" : "Atha Kanaani",
+      "illustrator" : "Artur Nakhodkin",
       "is_unique" : true,
-      "name" : "Dead Man's Chest",
+      "name" : "Abyssal Casket",
       "pack_code" : "659e5f7c-789d-4db6-bd4a-ebe4b16b9cd1",
       "position" : 1,
       "quantity" : 1,
       "skill_intellect" : 1,
       "skill_wild" : 1,
       "skill_willpower" : 1,
-      "text" : "Limit 1 per deck.\nChange \"1\" on each copy of Drowned Soul to \"2.\"\n<b>Forced</b> - After Dead Man's Chest enters play: Search your bonded cards for 3 copies of Drowned Soul and draw them.",
+      "text" : "Limit 1 per deck.\nChange \"1\" on each copy of Drowned Soul to \"2.\"\n<b>Forced</b> - After Abyssal Casket enters play: Search your bonded cards for 3 copies of Drowned Soul and draw them.",
       "traits" : "Item. Relic. Cursed.",
       "type_code" : "asset",
       "xp" : 3,
-      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1779133732/nupdmzpx9pxvrlpyert0.jpg",
-      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1779133734/ijr0qvahwxumkxabmux5.png"
+      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1784991963/vgn63u1rwwkwsg94xjmu.jpg",
+      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1784991964/i4dejd43glicqv8mgq79.png"
     }, {
       "code" : "13423d8f-aa0f-48cc-a6bf-0a8c2b47038b",
       "cost" : 1,
@@ -531,7 +531,7 @@
       "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932339/olptd5lqa3ty6zlvubvb.png"
     }, {
       "code" : "18f7b8e4-ab6f-46a4-8140-9174c3953fc2",
-      "cost" : 3,
+      "cost" : 2,
       "deck_limit" : 2,
       "faction_code" : "mystic",
       "name" : "Shattered Veil",
@@ -544,22 +544,23 @@
       "traits" : "Spell.",
       "type_code" : "asset",
       "xp" : 0,
-      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932266/abdi32yog1u0h2knps8q.jpg",
-      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932268/iui9ipyhuvcurpmb44u3.png"
+      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781239445/ta31wdocj8wo97qsrvfd.jpg",
+      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781795738/moif6rcvmpa8rdjer8rl.png"
     }, {
       "code" : "1a9a1d99-a261-4996-a6f5-5eaa3fd8a260",
       "cost" : 2,
       "deck_limit" : 2,
       "faction_code" : "survivor",
-      "name" : "Fishing Net",
+      "name" : "Driftnet",
       "pack_code" : "659e5f7c-789d-4db6-bd4a-ebe4b16b9cd1",
       "position" : 1,
       "quantity" : 2,
-      "text" : "Attach to your location. Limit 1 [[Trap]] per location.\n<b>Forced --</b> When a non-[[Elite]] enemy would enter attached location: Exhaust that enemy. It does not ready during the next upkeep phase. Discard Fishing Net.",
+      "text" : "Attach to the nearest empty location. Limit 1 [[Trap]] per location.\n<b>Forced --</b> When a non-[[Elite]] enemy would enter attached location: Exhaust that enemy. It does not ready during the next upkeep phase. Discard Driftnet.",
+      "traits" : "Trap.",
       "type_code" : "event",
       "xp" : 0,
-      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1780931219/e41bs8b613x1mhcsgn4l.jpg",
-      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1780933222/bssvv0wph4anwh3zmheg.png"
+      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1784991943/kq3mwclzkssailmrdfgd.jpg",
+      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1784991945/bgmdmtoohox5rhopqrvw.png"
     }, {
       "code" : "1cd98f09-dc9d-4883-8b2c-3c039208c5f5",
       "cost" : 1,
@@ -616,7 +617,7 @@
       "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932042/nk4xdqdxoid8gulgpywa.png"
     }, {
       "back_name" : "Abel Crowe",
-      "back_text" : "<b>Deck Size</b>: 30.\n<b>Deckbuilding Options</b>: Survivor cards ([survivor]) level 0-5, Neutral cards level 0-5, up to 10 other [[Tactic]] and/or [[Trick]] cards level 0-2.\n<b>Deckbuilding Requirements (do not count toward deck size)</b>: Recast, Fish, 1 random basic weakness.",
+      "back_text" : "<b>Deck Size</b>: 30.\n<b>Deckbuilding Options</b>: Survivor cards ([survivor]) level 0-5, Neutral cards level 0-5, up to 10 other [[Tactic]] and/or [[Trick]] cards level 0-2.\n<b>Deckbuilding Requirements (do not count toward deck size)</b>: Recast, Ashfin Shark, 1 random basic weakness.",
       "code" : "1e2a64c1-fc3a-48ae-93b7-2e18d239e9cf",
       "deck_requirements" : "size:30, card:02d79387-e6d9-407d-a53c-21f4ed2f9202, card:5000c1b4-4c10-4c92-9845-6be9511b8abb, random:subtype:basicweakness",
       "deck_options" : [ {
@@ -658,10 +659,10 @@
       "text" : "[free] During your turn: Attach an event from your hand to your location. (Limit once per round.)\n[reaction] When an enemy enters a location: Play an event you own attached to that location as if you were there.\n[elder_sign] effect: +1. You may return a card you control to your hand.",
       "traits" : "Hunter.",
       "type_code" : "investigator",
-      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1780116450/juaasy1mknlzfiqaxqrg.jpg",
-      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1780116505/cutlkogmoav07z3apvcd.png",
-      "back_image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1780116451/tbpqznq9wuv6ny1dcmwm.jpg",
-      "back_thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1780116506/wtcb21xx7bvgfqsjflyi.png"
+      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1784991957/ydqu5gnjvplswlomjplo.jpg",
+      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1784991958/qjp2fabrtngg6pumxvts.png",
+      "back_image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1784991959/scnk2zadzppecorkehjw.jpg",
+      "back_thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1784991960/gghrz4rvqu9ifzhrruwd.png"
     }, {
       "code" : "1eefeb17-5a68-4d70-82ea-2659f1bd491f",
       "cost" : 2,
@@ -787,24 +788,6 @@
       "type_code" : "asset",
       "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1779133715/aqdnuejqr7ejhemzomgx.jpg",
       "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1779133716/awzyyl2fmnemmcyfnqka.png"
-    }, {
-      "code" : "26b1f14b-12e1-44f7-b037-9436cb859058",
-      "cost" : 2,
-      "deck_limit" : 2,
-      "faction_code" : "rogue",
-      "illustrator" : "Merilliza Chan",
-      "name" : "Tempest Snare",
-      "pack_code" : "659e5f7c-789d-4db6-bd4a-ebe4b16b9cd1",
-      "position" : 1,
-      "quantity" : 2,
-      "skill_agility" : 1,
-      "skill_willpower" : 2,
-      "text" : "Fast.\nAttach to your location or a connecting location.\n<b>Forced</b> - When an investigator or enemy enters attached location: For each investigator and non-[[Elite]] enemy at attached location, move them to a location up to 2 connections away. Exhaust each enemy moved by this effect. Discard Tempest Snare.",
-      "traits" : "Spell. Trap.",
-      "type_code" : "event",
-      "xp" : 2,
-      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932144/nids0ub8b0fbkkphrd54.jpg",
-      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932146/bgbzxlvx7knmnfojfv2s.png"
     }, {
       "code" : "273e77e9-da68-4de4-b682-247752e25f13",
       "cost" : 2,
@@ -935,8 +918,8 @@
       "traits" : "Item. Relic. Tome. Cursed.",
       "type_code" : "asset",
       "xp" : 5,
-      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1779973899/hs1apbrfnsayked1zkkl.jpg",
-      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1780112867/ajorvtvvlsgrntawanza.png"
+      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1784991954/qxehktogbxqmuzjhaanv.jpg",
+      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1784991955/vwof1kilmwmmuzx4srli.png"
     }, {
       "code" : "2e707485-3964-40c4-9b20-2fdd209b568b",
       "cost" : 2,
@@ -1232,7 +1215,6 @@
       "deck_limit" : 2,
       "faction_code" : "mystic",
       "illustrator" : "Donna Mae Dingding",
-      "is_unique" : true,
       "name" : "Kismet's Scales",
       "pack_code" : "659e5f7c-789d-4db6-bd4a-ebe4b16b9cd1",
       "position" : 1,
@@ -1240,12 +1222,12 @@
       "skill_combat" : 1,
       "skill_intellect" : 1,
       "subname" : "Karmic Judgement",
-      "text" : "<b>Forced</b> - At the end of the mythos phase: If the total amount of doom in play is...\n- ...even, add 1 [bless] token to the chaos bag.\n- ...odd, add 1 [curse] token to the chaos bag.",
+      "text" : "<b>Forced</b> - At the end of the round: If the total amount of doom in play is...\n- ...even, add 1 [bless] token to the chaos bag.\n- ...odd, add 1 [curse] token to the chaos bag.",
       "traits" : "Ritual. Blessed. Cursed.",
       "type_code" : "asset",
       "xp" : 0,
-      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932596/dpl7j7kgvbwullrvqnco.jpg",
-      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932598/cigjgxvfxu6nj1dfjj6l.png"
+      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781795742/byygvpljgynoo0kpwujs.jpg",
+      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781795744/wlgwayqa7sricoenrekr.png"
     }, {
       "code" : "3d59b16c-defe-4f26-b9f4-8e8abc54fc9a",
       "cost" : 4,
@@ -1476,11 +1458,13 @@
       "quantity" : 1,
       "restrictions" : "investigator:1e2a64c1-fc3a-48ae-93b7-2e18d239e9cf",
       "skill_agility" : 1,
+      "skill_combat" : 1,
+      "skill_wild" : 1,
       "text" : "Abel Crowe deck only.\n[reaction] When a ready card you own attached to a location would be discarded: Exhaust it instead. It cannot ready.",
       "traits" : "Talent.",
       "type_code" : "asset",
-      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1779973893/nmib3d1k7lnlknzbu0xr.jpg",
-      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1780112820/ijmenbu43bgkqdj0wygv.png"
+      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1784991961/bhgvkjgafp8ioobof1vt.jpg",
+      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1784991962/quy918pfig1lylzrginv.png"
     }, {
       "code" : "5465a855-230d-4843-8bd1-6f2a4d227d7a",
       "cost" : 5,
@@ -1657,27 +1641,6 @@
       "xp" : 2,
       "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932425/dkkl11ztlgisaoy36fee.jpg",
       "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932427/rnhnvqcckdr789svwd9s.png"
-    }, {
-      "code" : "5ce3c266-f8ee-4189-8df5-aa725a1996c2",
-      "cost" : 4,
-      "deck_limit" : 2,
-      "faction_code" : "mystic",
-      "faction2_code" : "survivor",
-      "illustrator" : "Sjoerd Provoost",
-      "name" : "Unkindness",
-      "pack_code" : "659e5f7c-789d-4db6-bd4a-ebe4b16b9cd1",
-      "position" : 1,
-      "quantity" : 2,
-      "skill_combat" : 1,
-      "skill_wild" : 1,
-      "skill_willpower" : 1,
-      "slot" : "Arcane",
-      "text" : "[reaction] When you discard a card from your hand or play area: Attach it facedown to Unkindness, as a raven.\n[reaction] When Unkindness would be dealt horror: Discard 1 raven.\n[free] Discard 1 raven and take 1 horror: Discover 1 clue at your location.",
-      "traits" : "Ally. Creature. Summon.",
-      "type_code" : "asset",
-      "xp" : 5,
-      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932243/lpbanye40hgdcxhttwbl.jpg",
-      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932245/uikyfsrcutxocel5utvk.png"
     }, {
       "code" : "61fbefae-7dde-4c0f-a57a-b79f0dcd8d04",
       "cost" : 1,
@@ -2018,7 +1981,7 @@
       "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1779029673/ees0gthqypwjx9lyegub.png"
     }, {
       "back_name" : "Clara Cartwright",
-      "back_text" : "<b>Deck Size</b>: 30.\n<b>Deckbuilding Options</b>: Seeker cards ([seeker]) level 0-5, Mystic cards ([mystic]) level 0-2, Neutral cards level 0-5.\n<b>Deckbuilding Requirements (do not count toward deck size)</b>: Fantastical Voyage, Plateau of Leng, 1 random basic weakness.",
+      "back_text" : "<b>Deck Size</b>: 30.\n<b>Deckbuilding Options</b>: Seeker cards ([seeker]) level 0-5, Neutral cards level 0-5, up to 5 other [[Tool]] cards level 0-3, up to 5 other [[Spell]] cards level 0-3.\n<b>Deckbuilding Requirements (do not count toward deck size)</b>: Fantastical Voyage, Plateau of Leng, 1 random basic weakness.",
       "code" : "74f6a647-2ede-4857-9ba3-610016c7d530",
       "deck_requirements" : "size:30, card:082bbff6-c85c-4700-9d33-96b488290ccf, card:58c68a41-f82d-45b7-81a4-d2ae5704ad6a, card:8fbcacc0-97d0-45da-8207-1ee07d44d785, random:subtype:basicweakness",
       "deck_options" : [ {
@@ -2028,17 +1991,25 @@
           "max" : 5
         }
       }, {
-        "faction" : [ "mystic" ],
-        "level" : {
-          "min" : 0,
-          "max" : 2
-        }
-      }, {
         "faction" : [ "neutral" ],
         "level" : {
           "min" : 0,
           "max" : 5
         }
+      }, {
+        "level" : {
+          "min" : 0,
+          "max" : 3
+        },
+        "limit" : 5,
+        "trait" : [ "Tool" ]
+      }, {
+        "level" : {
+          "min" : 0,
+          "max" : 3
+        },
+        "limit" : 5,
+        "trait" : [ "Spell" ]
       } ],
       "deck_limit" : 1,
       "double_sided" : true,
@@ -2059,10 +2030,10 @@
       "text" : "[reaction] After you successfully investigate: Search your bonded cards for a copy of Dreamspike and attach it to that location.\n[elder_sign] effect: +1. You may set a copy of Dreamspike in play aside, out of play.",
       "traits" : "Wayfarer. Dreamer.",
       "type_code" : "investigator",
-      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1780116444/sv6we3ieyanrrdbuy6cr.jpg",
-      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1780116515/sdi3p8lokfmtbdc8opfc.png",
-      "back_image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1780116445/namdbtoyn6p25lovklgl.jpg",
-      "back_thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1780116516/m6vhqsffsu2epplegche.png"
+      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781795632/xxqe8xkdmnfnx33fzbaq.jpg",
+      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781795747/vnvyxazug1baggpfv0yb.png",
+      "back_image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781795634/vrzchfezeyfquofetjpq.jpg",
+      "back_thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781795748/ofsirqdj0wefu3byhyps.png"
     }, {
       "code" : "75f2454c-3e16-4e1f-8fca-e7679df6fdbc",
       "cost" : 2,
@@ -2254,12 +2225,12 @@
       "skill_intellect" : 1,
       "skill_wild" : 1,
       "skill_willpower" : 1,
-      "text" : "Uses (1 secret). Limit 1 per investigator.\nYou get +1 [willpower] and +1 [intellect] for each secret here.\n<b>Forced</b> - After you enter a location: If the shroud value of your previous location is...\n- ...higher, remove 1 secret here.\n- ...lower, place 1 secret here.",
+      "text" : "Uses (1 secret). Limit 1 per investigator.\nYou get +1 [willpower] and [intellect] while there are 1 or more secrets here.\n<b>Forced</b> - After you enter a location: If the shroud value of your previous location is...\n- ...higher, remove 1 secret here. Gain 1 resource.\n- ...lower, place 1 secret here. Draw 1 card.",
       "traits" : "Talent.",
       "type_code" : "asset",
       "xp" : 4,
-      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932759/ehluu7ghsuqaqelisord.jpg",
-      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932761/mfecrbozbg3dmxuzln1d.png"
+      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1784991949/tyzpnjraybo1llvvrgsa.jpg",
+      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1784991950/hcqkewayw9aiunb5zkob.png"
     }, {
       "code" : "823d916e-35d6-4861-8c19-363642d54915",
       "deck_limit" : 2,
@@ -2485,12 +2456,12 @@
       "position" : 1,
       "quantity" : 2,
       "skill_agility" : 1,
-      "text" : "Uses (3 supplies). If Bait has no supplies, discard it.\n[reaction] When a non-[[Elite]] enemy would spawn at a location, spend 1 supply and exhaust Bait: Spawn it at a connecting location instead.",
+      "text" : "Uses (2 supplies). If Bait has no supplies, discard it.\n[reaction] When a non-[[Elite]] enemy would spawn at a location, spend 1 supply and exhaust Bait: Spawn it at a connecting location instead.",
       "traits" : "Item.",
       "type_code" : "asset",
       "xp" : 0,
-      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1779973935/v3ogrgc8ii6z5n9gdeuw.jpg",
-      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1780112824/fvbet2cvmj5xv1xov95u.png"
+      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1784991952/c6j4xfz7sv3vpctkzwkv.jpg",
+      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1784991953/mhflsbaxwwytqwb4vkxk.png"
     }, {
       "code" : "8b58431a-3c2c-46d0-930c-3bca386ee444",
       "cost" : 2,
@@ -2713,24 +2684,6 @@
       "xp" : 0,
       "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932867/scb9mvjjoxg7w1nzkk2v.jpg",
       "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932869/yxzde2arpgvxrf6dkusa.png"
-    }, {
-      "code" : "96082449-be3b-4285-b8f5-8e920b0cbf32",
-      "cost" : 2,
-      "deck_limit" : 2,
-      "faction_code" : "rogue",
-      "illustrator" : "Merilliza Chan",
-      "name" : "Tempest Snare",
-      "pack_code" : "659e5f7c-789d-4db6-bd4a-ebe4b16b9cd1",
-      "position" : 1,
-      "quantity" : 2,
-      "skill_agility" : 1,
-      "skill_willpower" : 1,
-      "text" : "Attach to your location.\n<b>Forced</b> - When an investigator or enemy enters attached location: For each investigator and non-[[Elite]] enemy at attached location, move them to a connecting location. Exhaust each enemy moved by this effect. Discard Tempest Snare.",
-      "traits" : "Spell. Trap.",
-      "type_code" : "event",
-      "xp" : 0,
-      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778931988/fjunkhkuoctq5wyffc8u.jpg",
-      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778931991/upumetratu97nu7cbg0v.png"
     }, {
       "code" : "9765029d-680c-4e7e-80ae-3e83e1a49f85",
       "deck_limit" : 2,
@@ -3022,19 +2975,19 @@
       "cost" : 3,
       "deck_limit" : 1,
       "faction_code" : "guardian",
-      "illustrator" : "Atha Kanaani",
+      "illustrator" : "Artur Nakhodkin",
       "is_unique" : true,
-      "name" : "Dead Man's Chest",
+      "name" : "Abyssal Casket",
       "pack_code" : "659e5f7c-789d-4db6-bd4a-ebe4b16b9cd1",
       "position" : 1,
       "quantity" : 1,
       "skill_willpower" : 2,
-      "text" : "Limit 1 per deck.\n<b>Forced</b> - After Dead Man's Chest enters play: Search your bonded cards for 3 copies of Drowned Soul and draw them.",
+      "text" : "Limit 1 per deck.\n<b>Forced</b> - After Abyssal Casket enters play: Search your bonded cards for 3 copies of Drowned Soul and draw them.",
       "traits" : "Item. Relic. Cursed.",
       "type_code" : "asset",
       "xp" : 0,
-      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932970/ywalvb5qvhhmi6g4b8ug.jpg",
-      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932972/bruhocqospmgtfwia6hr.png"
+      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1784991939/euzph8lzh31nrdow7okm.jpg",
+      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1784991940/v7o4qszdn13niswcf8bw.png"
     }, {
       "code" : "a6cb80a7-07bc-4523-a97b-5c5654c6932f",
       "cost" : 2,
@@ -3180,6 +3133,23 @@
       "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932256/vrxcmdy3awbzhz1blgaa.jpg",
       "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932259/iiu7kc8xfcdzwnsepsbk.png"
     }, {
+      "code" : "b2237033-d8da-48d4-b8fc-c1ecfc5bec4a",
+      "cost" : 0,
+      "deck_limit" : 2,
+      "faction_code" : "mystic",
+      "illustrator" : "Danny Ingrassia",
+      "name" : "Ouija Board",
+      "pack_code" : "659e5f7c-789d-4db6-bd4a-ebe4b16b9cd1",
+      "position" : 1,
+      "quantity" : 2,
+      "skill_willpower" : 1,
+      "text" : "[free] Exhaust Ouija Board: Place 1 doom here. \n[free] During a skill test on an asset at you control, move 1 doom here to that asset: You get +2 skill value for this test. (Limit once per test).",
+      "traits" : "Item. Tool.",
+      "type_code" : "asset",
+      "xp" : 0,
+      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781232063/wsakvpfjvzgrwneprgyl.jpg",
+      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781795756/e9f7aubsxdtrnanxpgqo.png"
+    }, {
       "code" : "b33524da-ee23-47a8-aba8-c5f9f0dced91",
       "cost" : 2,
       "deck_limit" : 2,
@@ -3235,7 +3205,7 @@
       "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932110/y57bogwcid7ktg8qxvwx.png"
     }, {
       "back_name" : "Bellatrix Ricci",
-      "back_text" : "<b>Deck Size</b>: 30.\n<b>Deckbuilding Options</b>: Rogue cards ([rogue]) level 0-5, cards that \"define X\" level 0-5, Neutral cards level 0-5, up to 5 other level 0 Seeker and/or Survivor cards ([seeker] and/or [survivor]).\n<b>Deckbuilding Requirements (do not count toward deck size)</b>: Counterfeit, Doppelgänger, 1 random basic weakness.",
+      "back_text" : "<b>Deck Size</b>: 30.\n<b>Deckbuilding Options</b>: Rogue cards ([rogue]) level 0-5, cards that \"define X\" level 0-5, Neutral cards level 0-5.\n<b>Deckbuilding Requirements (do not count toward deck size)</b>: Counterfeit, Doppelgänger, 1 random basic weakness.",
       "code" : "b7962b11-db7f-4898-b088-a865afc7f7f4",
       "deck_requirements" : "size:30, card:977d33ed-c92b-4468-afe6-ecec39f4f4ac, card:fdfbd78d-b1de-4443-86a7-a6b01571b8b0, random:subtype:basicweakness",
       "deck_options" : [ {
@@ -3267,14 +3237,14 @@
       "deck_limit" : 1,
       "double_sided" : true,
       "faction_code" : "rogue",
-      "health" : 6,
+      "health" : 7,
       "illustrator" : "Rui Li",
       "is_unique" : true,
       "name" : "Bellatrix Ricci",
       "pack_code" : "659e5f7c-789d-4db6-bd4a-ebe4b16b9cd1",
       "position" : 1,
       "quantity" : 1,
-      "sanity" : 8,
+      "sanity" : 7,
       "skill_agility" : 4,
       "skill_combat" : 3,
       "skill_intellect" : 4,
@@ -3283,10 +3253,10 @@
       "text" : "[reaction] When another player card you own defines \"X\": X is either 1 less or 1 more instead.\n[elder_sign] effect: +1. The next time you trigger the above [reaction] this round, change \"1\" to \"2\".",
       "traits" : "Criminal. Syndicate.",
       "type_code" : "investigator",
-      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1780116446/rptw2sxsuquohgrgvnxm.jpg",
-      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1780116512/k3q9cfypwsuxlemtpghc.png",
-      "back_image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1780116447/ijtzeq1cja8b8wi3iucm.jpg",
-      "back_thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1780116513/jnqrnbnd0itasqnjcmww.png"
+      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781795896/kxtzkkorghki27odreot.jpg",
+      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781795940/hkhpqf9ombwjwa2bg1ib.png",
+      "back_image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781795897/ktp5fuuv0yqmloacodky.jpg",
+      "back_thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781795941/jofjm6hnn4bbj4ry3jcz.png"
     }, {
       "code" : "b807e63c-149e-46c3-bd17-e346644c7aa7",
       "cost" : 2,
@@ -3444,12 +3414,12 @@
       "skill_agility" : 1,
       "skill_combat" : 1,
       "slot" : "Ally",
-      "text" : "Fast.\n[action]: <b>Investigate</b> ([agility]). You get +2 [agility] for this investigation and may investigate a revealed connecting location. After this test ends, return Falcon to your hand.\n[reaction] After you commit Falcon to a skill test: Deal 1 damage to an enemy at your location.",
+      "text" : "Fast.\n[action]: <b>Fight/Investigate</b> ([agility]). You get +2 [agility] for this skill test. After this test ends, return Falcon to your hand.\n[reaction] After you commit Falcon to a skill test: Deal 1 damage to an enemy at your location.",
       "traits" : "Ally. Creature.",
       "type_code" : "asset",
       "xp" : 3,
-      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781020430/qe0hosxntsyf3vvghcbb.jpg",
-      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781022323/mowbqbo9idasvlippjst.png"
+      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1784991947/xdvjkrfatfljkrm4tmub.jpg",
+      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1784991948/qsc3goz0kfwke8bvkdqz.png"
     }, {
       "back_name" : "Miyu Yoshino",
       "back_text" : "<b>Deck Size</b>: 30.\n<b>Deckbuilding Options</b>: Mystic cards ([mystic]) level 0-5, Survivor cards ([survivor]) level 0-2, Neutral cards level 0-5.\n<b>Deckbuilding Requirements (do not count toward deck size)</b>: Tsukumogami, Karakasa Obake, 1 random basic weakness.",
@@ -3565,11 +3535,11 @@
       "skill_willpower" : 1,
       "slot" : "Arcane",
       "text" : "Uses (4 charges).\n[free] During your turn, spend 1 charge and exhaust Beckon: Draw the top card of the encounter deck. Then, discover 1 clue at your location.",
-      "traits" : "Ritual.",
+      "traits" : "Spell.",
       "type_code" : "asset",
       "xp" : 0,
-      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1780026021/ny6y6xjgu68ty8gwpqfv.jpg",
-      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1780112864/ybi7oaayjf0oaltge8ty.png"
+      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781239444/rtfqb9guwwbzmsebbq6b.jpg",
+      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781795753/b14ovphmq1vvc3ahgswu.png"
     }, {
       "code" : "cea73d7e-d528-48f1-9aa8-e8952e0fa0a4",
       "cost" : 1,
@@ -3921,8 +3891,10 @@
       "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932377/gqwdmqjhvwftpup4xy70.jpg",
       "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932380/gowgose2n8rdexv2pqqk.png"
     }, {
+      "bonded_count" : 1,
+      "bonded_to" : "Abyssal Casket",
       "code" : "e91ed9c2-373b-4790-9588-3ad1587dbac5",
-      "deck_limit" : 1,
+      "deck_limit" : 0,
       "enemy_damage" : 1,
       "enemy_evade" : -2,
       "enemy_fight" : -2,
@@ -3936,11 +3908,11 @@
       "position" : 1,
       "quantity" : 1,
       "subtype_code" : "weakness",
-      "text" : "Bonded (Dead Man's Chest).\n<b>Spawn</b> - Any location.\nX is the shroud value of Drowned Soul's location.\n[reaction] When you defeat Drowned Soul: Discover 1 clue at its location. Set it aside, out of play.",
+      "text" : "Bonded (Abyssal Casket).\n<b>Spawn</b> - Any location.\nX is the shroud value of Drowned Soul's location.\n<b>Forced</b> - When you defeat Drowned Soul: Discover 1 clue at its location.",
       "traits" : "Monster.",
       "type_code" : "enemy",
-      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932715/jo05zksmmupvellai0ap.jpg",
-      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932718/mes9bocbo7aorjltbuph.png"
+      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1784991936/dxec7sntkle4d7psqfkg.jpg",
+      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1784991937/sebtdke2alab56iodrwl.png"
     }, {
       "code" : "ea1f8200-2a33-4fee-8468-8feb078e9c10",
       "cost" : 3,
@@ -4012,16 +3984,17 @@
       "skill_willpower" : 2,
       "slot" : "Arcane",
       "text" : "Uses (5 charges).\n[free] During your turn, spend 1 charge and exhaust Beckon: You get +2 skill value for the next skill test you perform this turn. Draw the top card of the encounter deck. Then, discover 1 clue at your location.",
-      "traits" : "Ritual.",
+      "traits" : "Spell.",
       "type_code" : "asset",
       "xp" : 3,
-      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1780110656/sjbd6xbifefrsyrx9zwv.jpg",
-      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1780112857/efmxyqb3xkzylsyrhcjy.png"
+      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781239446/bnnrlbtfdna3ev33xs4a.jpg",
+      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781795761/ctucofocsc0mjotbszht.png"
     }, {
       "code" : "ebfcbd58-067e-4da4-a986-058ba9b2e834",
       "cost" : 2,
       "deck_limit" : 2,
       "faction_code" : "neutral",
+      "illustrator" : "Elmo La Mantia",
       "name" : "Diver's Compass",
       "pack_code" : "659e5f7c-789d-4db6-bd4a-ebe4b16b9cd1",
       "position" : 1,
@@ -4032,8 +4005,8 @@
       "traits" : "Item. Tool.",
       "type_code" : "asset",
       "xp" : 0,
-      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1780029761/tnryc3nyc5pt9nmjbgvp.jpg",
-      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1780112865/h3ysypnpnfkq66q8s4u6.png"
+      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781239443/tbwoy1eg3poxs3rnkzpm.jpg",
+      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781795759/dwleluikgkfhhqf8hlnl.png"
     }, {
       "code" : "ed0e8a63-2247-4258-a9f2-ebf5863cf3a5",
       "cost" : 3,
@@ -4133,12 +4106,12 @@
       "position" : 1,
       "quantity" : 2,
       "skill_intellect" : 4,
-      "text" : "Max 1 committed per skill test.\nCommit only to a skill test you are performing. If you succeed, draw 1 card. Then, add Erudition to the play area of another investigator.\nWhile Erudition is in your play area, you may commit it as if it were in your hand.",
+      "text" : "Max 1 committed per skill test.\nCommit only to a skill test you are performing. If you succeed, draw 1 card. Then, add Erudition to the play area of another investigator at your location.\nWhile Erudition is in your play area, you may commit it as if it were in your hand.",
       "traits" : "Innate. Developed.",
       "type_code" : "skill",
       "xp" : 5,
-      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932689/pljkjised8t2gvo76u4c.jpg",
-      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932691/auf8xpbcppvrmwuuh0ax.png"
+      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781707722/y42hmufsklauhfekvdb3.jpg",
+      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781795755/z2idajnnk2uolqlrnbok.png"
     }, {
       "code" : "f4813d69-b9dd-450e-b403-1d4625ca9603",
       "cost" : 2,
@@ -4264,22 +4237,21 @@
       "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1778932532/hsxf7bwhxhuz9nufu50v.png"
     }, {
       "code" : "f7fa3f38-aa9c-4370-908a-124863c33b24",
-      "deck_limit" : 1,
+      "deck_limit" : 2,
       "faction_code" : "mystic",
       "illustrator" : "Donna Mae Dingding",
-      "is_unique" : true,
       "name" : "Kismet's Scales",
       "pack_code" : "659e5f7c-789d-4db6-bd4a-ebe4b16b9cd1",
       "permanent" : true,
       "position" : 1,
-      "quantity" : 1,
+      "quantity" : 2,
       "subname" : "Karmic Judgement",
-      "text" : "Permanent. Limit 1 per deck.\n<b>Forced</b> - At the end of the mythos phase: If the total amount of doom in play is...\n- ...even, add 1 [bless] token to the chaos bag.\n- ...odd, add 1 [curse] token to the chaos bag.",
+      "text" : "Permanent.\n<b>Forced</b> - At the end of the round: If the total amount of doom in play is...\n- ...even, add 1 [bless] token to the chaos bag.\n- ...odd, add 1 [curse] token to the chaos bag.",
       "traits" : "Ritual. Blessed. Cursed.",
       "type_code" : "asset",
-      "xp" : 3,
-      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1779973897/ubnelpgqqkewjmxqkn38.jpg",
-      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1780112858/xhgmzsgubbhql36rmeii.png"
+      "xp" : 2,
+      "image_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781239441/zys2gzfxi3xykvqeosfo.jpg",
+      "thumbnail_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1781795732/vrsgkg804t7eidmvri13.png"
     }, {
       "code" : "f8173f20-6f92-4234-88b1-c2a963b05d81",
       "cost" : 2,
@@ -4401,7 +4373,7 @@
     "packs" : [ {
       "code" : "659e5f7c-789d-4db6-bd4a-ebe4b16b9cd1",
       "name" : "The Fathomless Sea Investigator Expansion",
-      "date_release" : "2026-06-09",
+      "date_release" : "2026-07-25",
       "icon_url" : "https://res.cloudinary.com/dtvnk3ma4/image/upload/v1779133761/rmllrohnkou7bib8glxu.png"
     } ]
   }
